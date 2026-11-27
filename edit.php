@@ -145,7 +145,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
 
 <footer class="mt-auto py-4 text-center text-muted border-top bg-white">
     <div class="container">
-        <small>Tugas Sesi 6 : Implementasi Kriptografi Simetris Stream XOR &copy; <?= date('Y') ?></small>
+        <small>Implementasi Kriptografi Simetris Stream XOR &copy; <?= date('Y') ?></small>
     </div>
 </footer>
 

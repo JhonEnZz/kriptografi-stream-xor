@@ -1,4 +1,4 @@
-# TUGAS SESI 6 - IMPLEMENTASI KRIPTOGRAFI STREAM XOR
+# IMPLEMENTASI KRIPTOGRAFI SIMETRIS STREAM XOR
 
 Aplikasi CRUD (Create, Read, Update, Delete) sederhana berbasis web menggunakan PHP dan MySQL dengan penerapan algoritma kriptografi simetris **Stream XOR**.
 
@@ -55,7 +55,7 @@ Jalankan perintah berikut di terminal / command prompt pada folder proyek:
 ```bash
 git init
 git add .
-git commit -m "Tugas Sesi 6 - Implementasi Kriptografi Stream XOR MySQL"
+git commit -m "Implementasi Kriptografi Stream XOR MySQL"
 git branch -M main
 git remote add origin https://github.com/JhonEnZz/kriptografi-stream-xor.git
 git push -u origin main
