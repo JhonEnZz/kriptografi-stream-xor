@@ -61,7 +61,7 @@ $total_data = mysqli_num_rows($result);
         }
     </style>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 shadow-sm">
     <div class="container d-flex justify-content-between align-items-center">
@@ -75,7 +75,7 @@ $total_data = mysqli_num_rows($result);
     </div>
 </nav>
 
-<div class="container mb-5">
+<div class="container mb-5 flex-grow-1">
 
     <?php if (isset($_GET['status'])): ?>
         <?php if ($_GET['status'] === 'sukses_tambah'): ?>
@@ -206,7 +206,7 @@ $total_data = mysqli_num_rows($result);
     </div>
 </div>
 
-<footer class="mt-5 py-4 text-center text-muted border-top bg-white">
+<footer class="mt-auto py-4 text-center text-muted border-top bg-white">
     <div class="container">
         <small>Tugas Sesi 6 : Implementasi Kriptografi Simetris Stream XOR &copy; <?= date('Y') ?></small>
     </div>

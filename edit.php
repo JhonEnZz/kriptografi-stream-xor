@@ -66,7 +66,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
         }
     </style>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 shadow-sm">
     <div class="container d-flex justify-content-between align-items-center">
@@ -80,7 +80,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     </div>
 </nav>
 
-<div class="container py-4 mb-5">
+<div class="container py-4 mb-5 flex-grow-1">
     <div class="row justify-content-center">
         <div class="col-md-7">
             <div class="d-flex justify-content-between align-items-center mb-3">
@@ -143,7 +143,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     </div>
 </div>
 
-<footer class="mt-5 py-4 text-center text-muted border-top bg-white">
+<footer class="mt-auto py-4 text-center text-muted border-top bg-white">
     <div class="container">
         <small>Tugas Sesi 6 : Implementasi Kriptografi Simetris Stream XOR &copy; <?= date('Y') ?></small>
     </div>
